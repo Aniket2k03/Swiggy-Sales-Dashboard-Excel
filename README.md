@@ -33,4 +33,4 @@ This project presents an interactive sales dashboard built using Microsoft Excel
 - Charts & Data Visualization
 
 ## 📷 Dashboard Preview
-![Dashboard](Swiggy_dashboard_SS.png)
+![Dashboard](Swiggy_dashboard_SS.jpg)
